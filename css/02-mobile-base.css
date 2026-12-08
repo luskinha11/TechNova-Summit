@@ -726,3 +726,8 @@ thead {
     transition-duration: .01ms !important;
   }
 }
+
+
+.speaker-card img.nabin-foto {
+  object-position: center 22%;
+}
