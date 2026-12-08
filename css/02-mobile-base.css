@@ -407,3 +407,42 @@ input:user-invalid, select:user-invalid, textarea:user-invalid {
 address {
   font-style: normal;
 }
+
+.track-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-lg);
+}
+
+.track-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem .8rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  background: var(--color-bg-surface);
+  text-decoration: none;
+}
+
+.organizador-foto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  margin: 0 0 var(--space-sm);
+}
+
+.organizador-foto abbr {
+  display: grid;
+  place-items: center;
+  width: 5rem;
+  height: 5rem;
+  border-radius: var(--radius-full);
+  background: var(--color-secondary);
+  color: var(--color-text-inverse);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
