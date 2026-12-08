@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa ilustrativo do Centro de Eventos</title>
+  <desc id="desc">Mapa simples com ruas e a localização aproximada do centro de eventos.</desc>
+  <rect width="900" height="360" fill="#EEF2FF"/>
+  <g fill="none" stroke="#CBD5E1" stroke-width="26">
+    <path d="M-20 80H920M-20 190H920M120 -20V390M370 -20V390M650 -20V390"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="4">
+    <path d="M-20 80H920M-20 190H920M120 -20V390M370 -20V390M650 -20V390"/>
+  </g>
+  <rect x="420" y="110" width="170" height="130" rx="12" fill="#0F766E"/>
+  <path d="M505 125c-26 0-46 20-46 46 0 34 46 72 46 72s46-38 46-72c0-26-20-46-46-46z" fill="#F8FAFC"/>
+  <circle cx="505" cy="171" r="13" fill="#1D4ED8"/>
+  <text x="505" y="275" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#0F172A">Centro de Eventos</text>
+</svg>
