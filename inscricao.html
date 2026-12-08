@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Faça sua inscrição no TechNova Summit 2026.">
+<title>Inscrição | TechNova Summit 2026</title>
+<link rel="stylesheet" href="css/01-tokens-reset.css"><link rel="stylesheet" href="css/02-mobile-base.css"><link rel="stylesheet" href="css/03-tablet-layout.css" media="screen and (min-width: 768px)"><link rel="stylesheet" href="css/04-desktop-layout.css" media="screen and (min-width: 1024px)">
+</head>
+<body><a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+<header class="site-header"><div class="container"><a class="brand" href="index.html"><img src="assets/img/logo-technova.svg" width="44" height="44" alt="Logo TechNova"><span>TechNova Summit</span></a><nav class="site-nav" aria-label="Navegação Principal"><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="palestrantes.html">Palestrantes</a></li><li><a href="programacao.html">Programação</a></li><li><a href="ingressos.html">Ingressos</a></li><li><a href="inscricao.html" aria-current="page">Inscrição</a></li></ul></nav></div></header>
+<main id="conteudo-principal"><section class="page-intro"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Início</a></li><li aria-current="page">Inscrição</li></ol></nav><h1>Garanta sua participação.</h1><p>Preencha os dados para iniciar seu credenciamento.</p></div></section>
+<section class="container"><div class="form-layout"><form class="form-card" action="#" method="get">
+<fieldset><legend>1. Dados Pessoais</legend>
+<div class="campo"><label for="nome">Nome completo *</label><input id="nome" name="nome" type="text" autocomplete="name" required aria-required="true" minlength="3" placeholder="Seu nome completo"></div>
+<div class="campo"><label for="email">E-mail *</label><input id="email" name="email" type="email" autocomplete="email" required aria-required="true" placeholder="voce@exemplo.com"></div>
+<div class="campo"><label for="whatsapp">WhatsApp *</label><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="(11) 99999-9999" pattern="[0-9()+ -]{10,20}" required aria-required="true"><small>Informe DDD e número. Use apenas números, espaços, parênteses, + ou hífen.</small></div>
+<div class="campo"><label for="nascimento">Data de nascimento *</label><input id="nascimento" name="nascimento" type="date" required aria-required="true"></div>
+</fieldset>
+<fieldset><legend>2. Perfil Profissional e Trilha Preferida</legend>
+<div class="form-grid-curto"><div class="campo"><label for="estado">Estado *</label><select id="estado" name="estado" required aria-required="true"><option value="">Selecione</option><optgroup label="Região Sudeste"><option>São Paulo</option><option>Rio de Janeiro</option><option>Minas Gerais</option><option>Espírito Santo</option></optgroup><optgroup label="Outras regiões"><option>Rio Grande do Sul</option><option>Paraná</option><option>Santa Catarina</option><option>Outro estado</option></optgroup></select></div>
+<div class="campo"><label for="cidade">Cidade *</label><input id="cidade" name="cidade" type="text" required aria-required="true" autocomplete="address-level2"></div></div>
+<div class="campo"><label for="cargo">Perfil / cargo *</label><select id="cargo" name="cargo" required aria-required="true"><option value="">Selecione seu perfil</option><optgroup label="Estudo"><option>Estudante</option><option>Professor(a)</option></optgroup><optgroup label="Profissional"><option>Desenvolvedor(a)</option><option>Designer UX/UI</option><option>Gestor(a) de tecnologia</option><option>Outro profissional</option></optgroup></select></div>
+<div class="campo"><span class="campo-label">Tipo de ingresso *</span><div class="opcoes">
+<label class="opcao"><input type="radio" name="ingresso" value="estudante" required aria-required="true"> Estudante / Acadêmico</label>
+<label class="opcao"><input type="radio" name="ingresso" value="profissional"> Profissional Full Pass</label>
+<label class="opcao"><input type="radio" name="ingresso" value="corporativo"> Corporativo Equipe</label>
+</div></div>
+<div class="campo"><span class="campo-label">Trilhas de interesse</span><div class="opcoes">
+<label class="opcao"><input type="checkbox" name="trilhas" value="css"> Mobile-First &amp; CSS Moderno</label>
+<label class="opcao"><input type="checkbox" name="trilhas" value="w3c"> Acessibilidade &amp; W3C</label>
+<label class="opcao"><input type="checkbox" name="trilhas" value="performance"> Performance Front-End</label>
+<label class="opcao"><input type="checkbox" name="trilhas" value="ux"> Arquitetura UX Mobile</label>
+</div></div>
+</fieldset>
+<fieldset><legend>3. Acessibilidade e Alimentação</legend>
+<div class="campo"><span class="campo-label">Recursos de acessibilidade necessários</span><div class="opcoes">
+<label class="opcao"><input type="checkbox" name="acessibilidade" value="libras"> Intérprete de Libras</label>
+<label class="opcao"><input type="checkbox" name="acessibilidade" value="audiodescricao"> Audiodescrição</label>
+<label class="opcao"><input type="checkbox" name="acessibilidade" value="mobilidade"> Apoio de mobilidade / rota acessível</label>
+<label class="opcao"><input type="checkbox" name="acessibilidade" value="outro"> Outro recurso (descrever abaixo)</label>
+</div></div>
+<div class="campo"><label for="alimentacao">Preferência alimentar</label><select id="alimentacao" name="alimentacao"><option value="">Selecione</option><option>Sem restrições</option><option>Vegetariana</option><option>Vegana</option><option>Sem glúten</option><option>Sem lactose</option><option>Outra restrição</option></select></div>
+<div class="campo"><label for="observacoes">Observações e necessidades adicionais</label><textarea id="observacoes" name="observacoes" placeholder="Conte à organização como podemos ajudar."></textarea></div>
+</fieldset>
+<fieldset><legend>4. Termos e Confirmação</legend>
+<div class="campo"><label class="opcao" for="termos"><input id="termos" name="termos" type="checkbox" required aria-required="true"> Li e aceito os termos de participação e a política de credenciamento. *</label></div>
+<div class="campo"><label class="opcao" for="novidades"><input id="novidades" name="novidades" type="checkbox"> Quero receber novidades sobre o evento por e-mail.</label></div>
+<button class="botao" type="submit">Enviar inscrição</button>
+<p><small>* Campos obrigatórios. O formulário utiliza validação nativa do navegador.</small></p>
+</fieldset>
+</form>
+<aside class="painel resumo-pedido"><h2>Resumo do pedido</h2><p><strong>TechNova Summit &amp; Academy</strong></p><p><time datetime="2026-11-18">18 e 19 de novembro de 2026</time></p><p>Centro de Convenções TechNova</p><hr><p>Selecione o tipo de ingresso no formulário para registrar sua preferência.</p><p>O envio deste formulário demonstra interesse de inscrição. A confirmação final depende das orientações da organização.</p><a href="ingressos.html">Consultar planos e benefícios</a></aside>
+</div></section></main>
+<footer class="site-footer"><div class="container"><div class="footer-grid"><section><h2>TechNova Summit</h2><p>Conectando pessoas, ideias e o futuro da Web.</p></section><section><h2>Mapa do site</h2><ul><li><a href="index.html">Início</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="palestrantes.html">Palestrantes</a></li></ul></section><section><h2>Participe</h2><ul><li><a href="programacao.html">Programação</a></li><li><a href="ingressos.html">Ingressos</a></li></ul></section></div><div class="footer-bottom"><p>© 2026 TechNova Summit &amp; Academy.</p></div></div></footer></body></html>
