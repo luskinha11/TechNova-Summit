@@ -464,3 +464,265 @@ address {
   font-weight: 700;
   text-decoration: none;
 }
+
+
+/* Visual escuro: acabamento e interacoes */
+a {
+  color: #f2f2f2;
+  text-underline-offset: .22em;
+}
+
+.site-header {
+  border-bottom: 1px solid #292929;
+}
+
+.menu a {
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+  background: #f5f5f5;
+  color: #080808;
+}
+
+.hero {
+  background: radial-gradient(ellipse at 80% 10%, #242424 0, #090909 48%, #050505 100%);
+}
+
+.hero h1,
+.page-heading h1 {
+  color: #fff;
+  letter-spacing: -.035em;
+}
+
+.tag {
+  background: #252525;
+  color: #f5f5f5;
+  border: 1px solid #3b3b3b;
+}
+
+.button {
+  background: #050505;
+  color: #fff !important;
+  border: 1px solid #777;
+  border-radius: .45rem;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, .25);
+  transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.button:hover {
+  background: #242424;
+  color: #fff !important;
+  border-color: #eee;
+  transform: translateY(-2px);
+  box-shadow: 0 9px 22px rgba(0, 0, 0, .4);
+}
+
+.button.secondary {
+  background: transparent;
+  color: #fff !important;
+  border-color: #777;
+}
+
+.button.secondary:hover {
+  background: #fff;
+  color: #080808 !important;
+}
+
+.button-row {
+  gap: .75rem;
+}
+
+.section h2 {
+  color: #fff;
+}
+
+.section-alt,
+.page-heading {
+  background: #0d0d0d;
+}
+
+.hero-note,
+.info-box,
+.card,
+.stat,
+.speaker-card,
+.plan,
+.form-box,
+fieldset,
+details,
+.track-links a,
+.tabela-agenda tr {
+  background: #151515;
+  color: #f5f5f5;
+  border-color: #353535;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+}
+
+.card,
+.stat,
+.speaker-card,
+.plan,
+.info-box,
+.form-box {
+  transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+}
+
+.card:hover,
+.stat:hover,
+.speaker-card:hover,
+.plan:hover {
+  transform: translateY(-4px);
+  border-color: #777;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .32);
+}
+
+.section-intro,
+.page-heading p,
+.card p,
+.speaker-card p,
+.stat dt,
+figcaption,
+.breadcrumb {
+  color: #bdbdbd;
+}
+
+.card h3,
+.speaker-card h3,
+.plan h2,
+legend,
+label,
+summary,
+.stat dd,
+.price {
+  color: #fff;
+}
+
+.plan.featured {
+  border-color: #eee;
+}
+
+.track-links a {
+  color: #fff;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.track-links a:hover {
+  background: #fff;
+  color: #080808;
+  border-color: #fff;
+}
+
+input,
+select,
+textarea {
+  background: #0c0c0c;
+  color: #fff;
+  border-color: #454545;
+  color-scheme: dark;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #929292;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #eee;
+  outline-color: #eee;
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+  border-color: #777;
+}
+
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border-color: #ff7777;
+}
+
+th,
+td {
+  border-color: #393939;
+}
+
+tbody tr:nth-child(even) {
+  background: #1b1b1b;
+}
+
+thead {
+  background: #050505;
+  color: #fff;
+}
+
+.timeline {
+  border-color: #aaa;
+}
+
+.timeline strong {
+  color: #fff;
+}
+
+.organizador-foto abbr {
+  background: #292929;
+  border: 1px solid #555;
+  color: #fff;
+}
+
+.site-footer {
+  border-top: 1px solid #292929;
+}
+
+.skip-link {
+  background: #fff;
+  color: #080808;
+}
+
+:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main > section {
+    animation: aparecer .55s ease both;
+  }
+
+  .hero-content {
+    animation: subir .7s ease both;
+  }
+
+  .card,
+  .speaker-card,
+  .plan,
+  .stat {
+    animation: aparecer .55s ease both;
+  }
+
+  @keyframes aparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes subir {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
