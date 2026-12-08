@@ -1,0 +1,13 @@
+@media screen and (min-width: 1024px) {
+  .hero h1, .page-heading h1 { font-size: 2.5rem; }
+  .section h2 { font-size: 1.875rem; }
+  .stats { grid-template-columns: repeat(4, 1fr); }
+  .card-grid { grid-template-columns: repeat(4, 1fr); }
+  .speaker-grid { grid-template-columns: repeat(2, 1fr); }
+  .speaker-card { min-height: 13rem; }
+  .plans { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  .plan:last-child { grid-column: auto; }
+  .plan.featured { transform: translateY(-.5rem); }
+  .form-layout { display: grid; grid-template-columns: 2fr 1fr; align-items: start; gap: var(--space-lg); }
+  .footer-content { display: block; }
+}
