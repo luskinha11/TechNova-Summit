@@ -452,6 +452,16 @@ address {
   margin: 0 0 var(--space-sm);
 }
 
+
+.organizador-foto img {
+  display: block;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
 .organizador-foto abbr {
   display: grid;
   place-items: center;
