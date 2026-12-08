@@ -1,0 +1,28 @@
+/* Camada Desktop: a partir de 1024px */
+@media screen and (min-width: 1024px) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 1.875rem; }
+  h3 { font-size: 1.25rem; }
+  .site-nav ul { gap: var(--space-xs); }
+  .site-nav a { padding-inline: 0.8rem; }
+  .hero .container { display: grid; grid-template-columns: 3fr 2fr; align-items: center; gap: var(--space-lg); }
+  .hero-media { margin: 0; }
+  .hero-media img { max-height: 28rem; }
+  .hero-content { max-width: 42rem; }
+  .metricas { grid-template-columns: repeat(4, 1fr); }
+  .grid-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .grid-speakers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card-speaker { grid-template-columns: 38% 1fr; }
+  .speaker-profile { grid-template-columns: 34% 1fr; }
+  .grid-organizacao { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .organizador img { width: 9rem; height: 9rem; }
+  .grid-plans { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+  .plano:last-child { grid-column: auto; }
+  .plano-destaque { transform: translateY(-0.8rem); }
+  .plano-destaque:hover { transform: translateY(-1.1rem); }
+  .tabela-agenda th, .tabela-agenda td { padding: 1rem; }
+  .tabela-agenda tbody tr:hover { background: var(--color-bg-alt); }
+  .form-layout { grid-template-columns: minmax(0, 65fr) minmax(16rem, 35fr); align-items: start; }
+  .footer-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid section { padding-inline: var(--space-sm); }
+}
