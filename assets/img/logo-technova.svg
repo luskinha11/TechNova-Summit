@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+<title id="title">TechNova Summit</title><desc id="desc">Símbolo geométrico azul formado por três faixas que representam inovação e conexão.</desc>
+<rect width="120" height="120" rx="24" fill="#1D4ED8"/>
+<path d="M24 32h72v14H24zm0 21h52v14H24zm0 21h32v14H24z" fill="#FFFFFF"/>
+<circle cx="88" cy="79" r="10" fill="#0F766E"/>
+</svg>
