@@ -54,6 +54,10 @@
     display: table;
   }
 
+  .tabela-agenda tfoot {
+    display: table-footer-group;
+  }
+
   .tabela-agenda thead {
     position: static;
     display: table-header-group;
