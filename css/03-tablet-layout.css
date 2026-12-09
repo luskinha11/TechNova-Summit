@@ -90,3 +90,31 @@
     gap: var(--space-sm);
   }
 }
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .header-content {
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .header-content nav {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    overflow: visible;
+    gap: .2rem;
+  }
+
+  .menu a {
+    padding: .55rem .65rem;
+    font-size: .92rem;
+  }
+
+  .container {
+    width: min(94%, 75rem);
+  }
+}
