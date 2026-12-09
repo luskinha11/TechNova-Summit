@@ -15,7 +15,10 @@
 <header class="site-header">
   <div class="container header-content">
     <a class="brand" href="index.html"><img src="assets/img/logo-technova.svg" width="42" height="42" alt=""> <span>TechNova Summit</span></a>
-    <nav aria-label="Navegação principal">
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-navigation" data-menu-toggle>
+      <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+    <nav id="primary-navigation" aria-label="Navegação principal">
       <ul class="menu">
         <li><a href="index.html" data-page="index.html">Início</a></li>
         <li><a href="sobre.html" data-page="sobre.html">Sobre</a></li>
@@ -86,5 +89,46 @@
     <p>Um encontro para aprender, trocar ideias e falar sobre tecnologia.</p>
   </div>
 </footer>
+
+<script>
+(() => {
+  const toggle = document.querySelector('[data-menu-toggle]');
+  const nav = document.getElementById('primary-navigation');
+  if (!toggle || !nav) return;
+
+  const closeMenu = () => {
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Abrir menu');
+    nav.classList.remove('is-open');
+  };
+
+  toggle.addEventListener('click', () => {
+    const willOpen = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(willOpen));
+    toggle.setAttribute('aria-label', willOpen ? 'Fechar menu' : 'Abrir menu');
+    nav.classList.toggle('is-open', willOpen);
+  });
+
+  nav.addEventListener('click', (event) => {
+    if (event.target.closest('a')) closeMenu();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!nav.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 768) closeMenu();
+  });
+})();
+</script>
+
 </body>
 </html>
