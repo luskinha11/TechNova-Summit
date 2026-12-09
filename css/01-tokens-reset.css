@@ -2,7 +2,7 @@
   --color-bg-page:#F8FAFC; --color-bg-surface:#FFFFFF; --color-bg-alt:#EEF2FF; --color-bg-dark:#0F172A;
   --color-primary:#1D4ED8; --color-primary-hover:#1E40AF; --color-secondary:#0F766E; --color-accent:#B45309;
   --color-text-main:#0F172A; --color-text-muted:#475569; --color-text-inverse:#F8FAFC;
-  --color-border:#CBD5E1; --color-nav-hover:#334155; --color-nav-outline:#64748b; --color-hero-muted:#E2E8F0; --color-error:#B91C1C; --color-success:#15803D;
+  --color-border:#CBD5E1; --color-error:#B91C1C; --color-success:#15803D;
   --space-xs:.5rem; --space-sm:1rem; --space-md:1.5rem; --space-lg:2.5rem; --space-xl:4rem;
   --radius-sm:.25rem; --radius-md:.5rem; --radius-full:9999px;
 }
