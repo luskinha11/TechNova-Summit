@@ -27,3 +27,27 @@
 .tabela-agenda th[scope=row]{display:table-cell}
 .footer-content{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Reforço: no desktop, a lista de navegação deve aparecer mesmo com details fechado. */
+@media screen and (min-width:768px){
+  header.site-header .header-content nav details.nav-disclosure{display:block!important;visibility:visible!important;overflow:visible!important}
+  header.site-header .header-content nav details.nav-disclosure>summary{display:none!important}
+  header.site-header .header-content nav details.nav-disclosure>ul.menu,
+  header.site-header .header-content nav details.nav-disclosure:not([open])>ul.menu{
+    display:flex!important;
+    visibility:visible!important;
+    opacity:1!important;
+    position:static!important;
+    width:auto!important;
+    height:auto!important;
+    max-height:none!important;
+    flex-direction:row!important;
+    flex-wrap:wrap!important;
+    justify-content:flex-end!important;
+    margin:0!important;
+    padding:0!important;
+    overflow:visible!important;
+  }
+  header.site-header .header-content nav details.nav-disclosure>ul.menu>li{display:list-item!important}
+  header.site-header .header-content nav details.nav-disclosure>ul.menu>li>a{display:flex!important}
+}
