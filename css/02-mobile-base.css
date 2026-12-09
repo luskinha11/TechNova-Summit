@@ -89,4 +89,3 @@ input:user-invalid,select:user-invalid,textarea:user-invalid{border-color:var(--
 .footer-content{display:grid;gap:var(--space-sm)}
 address{font-style:normal}
 .agenda-note{color:var(--color-text-muted)}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
