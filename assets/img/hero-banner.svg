@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="t"><title id="t">Ilustração do TechNova Summit 2026</title><rect width="900" height="600" fill="#0F172A"/><g fill="none" stroke="#60A5FA" stroke-width="3" opacity=".8"><path d="M80 120h740v360H80z"/><path d="M140 180h620v240H140z"/><path d="M200 240h500v120H200z"/></g><g fill="#F8FAFC"><circle cx="450" cy="300" r="95" opacity=".12"/><text x="450" y="285" text-anchor="middle" font-family="Arial,sans-serif" font-size="58" font-weight="700">TechNova</text><text x="450" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="32">SUMMIT 2026</text></g><g fill="#0F766E"><circle cx="145" cy="100" r="14"/><circle cx="755" cy="500" r="18"/><circle cx="760" cy="120" r="9"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Ilustração abstrata de tecnologia e conexões</title>
+  <desc id="descricao">Composição em preto, branco e cinza com formas geométricas, linhas conectadas e pontos que representam troca de ideias e tecnologia.</desc>
+  <rect width="900" height="600" rx="24" fill="#080808"/>
+  <g fill="none" stroke="#777777" stroke-width="3" opacity=".7">
+    <path d="M90 120H810V480H90Z" stroke-dasharray="10 14"/>
+    <path d="M170 190H730V410H170Z"/>
+    <path d="M250 260H650V340H250Z"/>
+    <path d="M170 190 250 260M730 190 650 260M170 410 250 340M730 410 650 340"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M450 125V220M450 380V475M210 300H330M570 300H690"/>
+    <path d="M330 300 390 240 450 300 510 240 570 300 510 360 450 300 390 360Z"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="450" cy="125" r="13"/><circle cx="450" cy="475" r="13"/>
+    <circle cx="210" cy="300" r="13"/><circle cx="690" cy="300" r="13"/>
+    <circle cx="390" cy="240" r="12"/><circle cx="510" cy="240" r="12"/>
+    <circle cx="390" cy="360" r="12"/><circle cx="510" cy="360" r="12"/>
+    <circle cx="450" cy="300" r="30"/>
+  </g>
+  <circle cx="450" cy="300" r="12" fill="#080808"/>
+  <g fill="#BDBDBD"><circle cx="125" cy="90" r="7"/><circle cx="775" cy="510" r="10"/><circle cx="790" cy="105" r="6"/><circle cx="105" cy="500" r="9"/></g>
+</svg>
