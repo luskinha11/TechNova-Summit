@@ -119,3 +119,5 @@ legend,label{color:#F5F5F5}
 .skip-link{background:#FFFFFF;color:#080808}
 .site-header,.site-footer,.hero{background:#000000;color:#FFFFFF}
 .hero p,.hero-image figcaption{color:#D0D0D0}
+/* Contraste do selo de identificação no banner principal. */
+.hero .tag{color:#080808;background:#F5F5F5}
